@@ -1,6 +1,6 @@
 cask "spoolwell" do
-  version "1.16.8"
-  sha256 "f4c61e294d2d63614e728b977cfea9884a639f216a03758631db6f2d1d23864b"
+  version "1.20.2"
+  sha256 "c056f435cca67083d40b57d1edf47483d1eaadf1de0c1160a226ae953775d181"
 
   url "https://pictureorg-keys.thepictureorg.workers.dev/release/toolbox/ThePictureOrg-Spoolwell-Mac-#{version}.zip"
   name "Spoolwell Video Finishing Toolbox"

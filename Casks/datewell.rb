@@ -1,6 +1,6 @@
 cask "datewell" do
-  version "1.6.39"
-  sha256 "7ae5268fde7b69c3d2c354ca09cb11b4c2c2f274d3a2658a4fd0903a770da9d6"
+  version "1.18.3"
+  sha256 "12ca99af0e9fc76a4512fdd5f5aa3fee0cea71775b97c085b17990d7ade4e2dd"
 
   url "https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Mac-#{version}.zip"
   name "Datewell"
