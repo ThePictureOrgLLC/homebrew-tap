@@ -1,6 +1,6 @@
 cask "matchwell" do
-  version "1.7.3"
-  sha256 "2bdb5a263c328e2a819fbb6ab1b7d68ec7dfa13cb909e4f2b625f1b97aa26e16"
+  version "1.7.6"
+  sha256 "1644994fbf0f5f3a1939b5b9a98b46d0db564df41c653c142454d366faacbfe2"
 
   url "https://pictureorg-keys.thepictureorg.workers.dev/release/matchwell/ThePictureOrg-Matchwell-Mac-#{version}.zip"
   name "Matchwell Photo Deduplicator"

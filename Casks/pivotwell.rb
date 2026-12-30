@@ -1,6 +1,6 @@
 cask "pivotwell" do
-  version "1.0.32"
-  sha256 "b001f56cc458bf7f94df2fe7ac3dc59dd1800769fccc8438d6ef6ac4d9f09cbc"
+  version "1.0.35"
+  sha256 "89bb3cc35040f1e8bbfa5f7c01258c5b86aa085e73ae45a9d995e30ad40d7682"
 
   url "https://pictureorg-keys.thepictureorg.workers.dev/release/rotationcheck/ThePictureOrg-Pivotwell-Mac-#{version}.zip"
   name "Pivotwell Photo Rotation Check"

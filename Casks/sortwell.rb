@@ -1,6 +1,6 @@
 cask "sortwell" do
-  version "1.6.33"
-  sha256 "521d893820b0859b1d79f6ed88a966ae23205d06aea8e0fc22ec540f6210b0dc"
+  version "1.6.35"
+  sha256 "47ea360833743df9c2c0d714f6b5ffbfe44a2e63ab9fc2caede00aa0363bfc6e"
 
   url "https://pictureorg-keys.thepictureorg.workers.dev/release/sortwell/ThePictureOrg-Sortwell-Mac-#{version}.zip"
   name "Sortwell Batch Sorter"

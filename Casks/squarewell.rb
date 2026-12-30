@@ -1,6 +1,6 @@
 cask "squarewell" do
-  version "1.6.110"
-  sha256 "f3715af33aea90f037b3c29257ee1db3915a080c9adf5b73c9e620426a1fe629"
+  version "1.6.115"
+  sha256 "a43078a173f67e244eeacc3d41aeacf4786d8ceec0e0578cb28a9f129d71239e"
 
   url "https://pictureorg-keys.thepictureorg.workers.dev/release/autocrop/ThePictureOrg-Squarewell-Mac-#{version}.zip"
   name "Squarewell Auto Crop & Straighten"
