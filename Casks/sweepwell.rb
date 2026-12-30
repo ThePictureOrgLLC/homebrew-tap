@@ -1,6 +1,6 @@
 cask "sweepwell" do
-  version "1.2.3"
-  sha256 "404812cf3e991ce39d7b8c34a6c815cf170a90f1c2e28dfcd9bd8760a227dcba"
+  version "1.2.5"
+  sha256 "07c50ff3aaff759cbea59ec53c43c097f71155383b2019b7ef1bcc78f657bf0f"
 
   url "https://pictureorg-keys.thepictureorg.workers.dev/release/sweepwright/ThePictureOrg-Sweepwell-Mac-#{version}.zip"
   name "Sweepwell Empty Folder Cleaner"
